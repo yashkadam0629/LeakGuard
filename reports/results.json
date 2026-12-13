@@ -1,0 +1,250 @@
+{
+  "summary": {
+    "breast_cancer": {
+      "naive_reported_auc": 0.9977,
+      "naive_production_auc": 0.9761,
+      "audited_reported_auc": 0.9418,
+      "audited_production_auc": 0.9894,
+      "leak_found": "5/5",
+      "false_leak_columns": 0,
+      "overlap_found": "5/5",
+      "missing_columns_found": "5/5",
+      "label_noise_precision": 0.871,
+      "label_noise_recall": 0.676
+    },
+    "synthetic_churn": {
+      "naive_reported_auc": 0.9911,
+      "naive_production_auc": 0.8795,
+      "audited_reported_auc": 0.8909,
+      "audited_production_auc": 0.9762,
+      "leak_found": "5/5",
+      "false_leak_columns": 0,
+      "overlap_found": "5/5",
+      "missing_columns_found": "5/5",
+      "label_noise_precision": 0.779,
+      "label_noise_recall": 0.653
+    }
+  },
+  "runs": [
+    {
+      "dataset": "breast_cancer",
+      "seed": 0,
+      "naive": {
+        "reported_auc": 0.9976,
+        "production_auc": 0.9679,
+        "gap": 0.0297
+      },
+      "audited": {
+        "reported_auc": 0.9257,
+        "production_auc": 0.9803,
+        "gap": -0.0546
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.8333,
+        "label_noise_recall": 0.7143
+      }
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 1,
+      "naive": {
+        "reported_auc": 0.9949,
+        "production_auc": 0.9904,
+        "gap": 0.0045
+      },
+      "audited": {
+        "reported_auc": 0.9363,
+        "production_auc": 0.991,
+        "gap": -0.0547
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.85,
+        "label_noise_recall": 0.8095
+      }
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 2,
+      "naive": {
+        "reported_auc": 1.0,
+        "production_auc": 0.9637,
+        "gap": 0.0363
+      },
+      "audited": {
+        "reported_auc": 0.9355,
+        "production_auc": 0.9925,
+        "gap": -0.0569
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.9167,
+        "label_noise_recall": 0.5238
+      }
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 3,
+      "naive": {
+        "reported_auc": 0.9965,
+        "production_auc": 0.9788,
+        "gap": 0.0177
+      },
+      "audited": {
+        "reported_auc": 0.9821,
+        "production_auc": 0.9941,
+        "gap": -0.0121
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.9333,
+        "label_noise_recall": 0.6667
+      }
+    },
+    {
+      "dataset": "breast_cancer",
+      "seed": 4,
+      "naive": {
+        "reported_auc": 0.9997,
+        "production_auc": 0.9795,
+        "gap": 0.0202
+      },
+      "audited": {
+        "reported_auc": 0.9294,
+        "production_auc": 0.9889,
+        "gap": -0.0595
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.8235,
+        "label_noise_recall": 0.6667
+      }
+    },
+    {
+      "dataset": "synthetic_churn",
+      "seed": 0,
+      "naive": {
+        "reported_auc": 0.9916,
+        "production_auc": 0.9616,
+        "gap": 0.03
+      },
+      "audited": {
+        "reported_auc": 0.9128,
+        "production_auc": 0.9923,
+        "gap": -0.0794
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.8783,
+        "label_noise_recall": 0.7378
+      }
+    },
+    {
+      "dataset": "synthetic_churn",
+      "seed": 1,
+      "naive": {
+        "reported_auc": 0.9925,
+        "production_auc": 0.8763,
+        "gap": 0.1161
+      },
+      "audited": {
+        "reported_auc": 0.8771,
+        "production_auc": 0.9839,
+        "gap": -0.1068
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.7662,
+        "label_noise_recall": 0.6844
+      }
+    },
+    {
+      "dataset": "synthetic_churn",
+      "seed": 2,
+      "naive": {
+        "reported_auc": 0.9941,
+        "production_auc": 0.915,
+        "gap": 0.0791
+      },
+      "audited": {
+        "reported_auc": 0.9086,
+        "production_auc": 0.9824,
+        "gap": -0.0738
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.8683,
+        "label_noise_recall": 0.6444
+      }
+    },
+    {
+      "dataset": "synthetic_churn",
+      "seed": 3,
+      "naive": {
+        "reported_auc": 0.9905,
+        "production_auc": 0.8179,
+        "gap": 0.1726
+      },
+      "audited": {
+        "reported_auc": 0.883,
+        "production_auc": 0.9573,
+        "gap": -0.0743
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.6985,
+        "label_noise_recall": 0.6178
+      }
+    },
+    {
+      "dataset": "synthetic_churn",
+      "seed": 4,
+      "naive": {
+        "reported_auc": 0.9868,
+        "production_auc": 0.8269,
+        "gap": 0.16
+      },
+      "audited": {
+        "reported_auc": 0.8729,
+        "production_auc": 0.9649,
+        "gap": -0.092
+      },
+      "audit": {
+        "leak_column_found": true,
+        "other_columns_flagged_as_leak": [],
+        "overlap_found": true,
+        "missing_columns_found": true,
+        "label_noise_precision": 0.6823,
+        "label_noise_recall": 0.5822
+      }
+    }
+  ]
+}

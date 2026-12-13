@@ -1,0 +1,141 @@
+[
+  {
+    "check": "target_leakage",
+    "severity": "high",
+    "message": "post_outcome_flag alone separates the classes (AUC 0.972)",
+    "evidence": {
+      "column": "post_outcome_flag",
+      "single_feature_auc": 0.9719
+    },
+    "fix": "check when this field is recorded; if after the outcome, remove it"
+  },
+  {
+    "check": "missing_values",
+    "severity": "medium",
+    "message": "compactness_error: 9.9% missing",
+    "evidence": {
+      "column": "compactness_error",
+      "rate": 0.0985
+    },
+    "fix": "impute inside the training pipeline (fit on train only) or drop the column"
+  },
+  {
+    "check": "missing_values",
+    "severity": "medium",
+    "message": "mean_radius: 9.0% missing",
+    "evidence": {
+      "column": "mean_radius",
+      "rate": 0.0901
+    },
+    "fix": "impute inside the training pipeline (fit on train only) or drop the column"
+  },
+  {
+    "check": "missing_values",
+    "severity": "medium",
+    "message": "mean_concavity: 9.0% missing",
+    "evidence": {
+      "column": "mean_concavity",
+      "rate": 0.0901
+    },
+    "fix": "impute inside the training pipeline (fit on train only) or drop the column"
+  },
+  {
+    "check": "duplicates",
+    "severity": "medium",
+    "message": "102 rows share identical features (51 groups, 0 with conflicting labels)",
+    "evidence": {
+      "groups": [
+        [
+          28,
+          302
+        ],
+        [
+          50,
+          285
+        ],
+        [
+          147,
+          325
+        ],
+        [
+          74,
+          369
+        ],
+        [
+          248,
+          283
+        ],
+        [
+          6,
+          128
+        ],
+        [
+          221,
+          444
+        ],
+        [
+          290,
+          429
+        ],
+        [
+          123,
+          273
+        ],
+        [
+          51,
+          450
+        ]
+      ],
+      "conflicting_groups": []
+    },
+    "fix": "drop exact duplicates before splitting; review conflicting labels"
+  },
+  {
+    "check": "label_noise",
+    "severity": "medium",
+    "message": "18 rows (4.2%) have labels the model confidently disagrees with",
+    "evidence": {
+      "rows": [
+        23,
+        53,
+        64,
+        78,
+        102,
+        132,
+        147,
+        168,
+        214,
+        252,
+        280,
+        334,
+        401,
+        407,
+        419,
+        433,
+        442,
+        469
+      ],
+      "suspect_index": [
+        23,
+        53,
+        64,
+        78,
+        102,
+        132,
+        147,
+        168,
+        214,
+        252,
+        280,
+        334,
+        401,
+        407,
+        419,
+        433,
+        442,
+        469
+      ]
+    },
+    "fix": "send these rows for review before training"
+  }
+]
